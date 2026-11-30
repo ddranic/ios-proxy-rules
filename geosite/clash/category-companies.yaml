@@ -279,6 +279,7 @@ payload:
   - DOMAIN-SUFFIX,alibabacloud.com.sg
   - DOMAIN-SUFFIX,alibabacloud.com.tw
   - DOMAIN-SUFFIX,alibabacloud.com
+  - DOMAIN-SUFFIX,alibabacloudsso.com
   - DOMAIN-SUFFIX,alicloud.com
   - DOMAIN-SUFFIX,alienware.ae
   - DOMAIN-SUFFIX,alienware.at
