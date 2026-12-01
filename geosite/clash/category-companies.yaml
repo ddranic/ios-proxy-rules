@@ -539,6 +539,7 @@ payload:
   - DOMAIN-SUFFIX,apple-store.net
   - DOMAIN-SUFFIX,apple-store.wang
   - DOMAIN-SUFFIX,apple-studies.com
+  - DOMAIN-SUFFIX,apple-support.akadns.net
   - DOMAIN-SUFFIX,apple-usa.net
   - DOMAIN-SUFFIX,apple-watch.com.ru
   - DOMAIN-SUFFIX,apple.ae
@@ -562,6 +563,7 @@ payload:
   - DOMAIN-SUFFIX,apple.co.uk
   - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,apple.com.af
+  - DOMAIN-SUFFIX,apple.com.akadns.net
   - DOMAIN-SUFFIX,apple.com.au
   - DOMAIN-SUFFIX,apple.com.bo
   - DOMAIN-SUFFIX,apple.com.br
@@ -569,6 +571,7 @@ payload:
   - DOMAIN-SUFFIX,apple.com.co
   - DOMAIN-SUFFIX,apple.com.de
   - DOMAIN-SUFFIX,apple.com.do
+  - DOMAIN-SUFFIX,apple.com.edgekey.net
   - DOMAIN-SUFFIX,apple.com.gr
   - DOMAIN-SUFFIX,apple.com.gy
   - DOMAIN-SUFFIX,apple.com.jm
@@ -1862,6 +1865,7 @@ payload:
   - DOMAIN-SUFFIX,cdkworkshop.com
   - DOMAIN-SUFFIX,cdmatech.com
   - DOMAIN-SUFFIX,cdn-apple.com
+  - DOMAIN-SUFFIX,cdn-apple.com.akadns.net
   - DOMAIN-SUFFIX,cdn-vk.net
   - DOMAIN-SUFFIX,cdn-vk.ru
   - DOMAIN-SUFFIX,cdninstagram.com
@@ -3948,7 +3952,9 @@ payload:
   - DOMAIN-SUFFIX,icloud-sandbox.com
   - DOMAIN-SUFFIX,icloud.ch
   - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,icloud.com.akadns.net
   - DOMAIN-SUFFIX,icloud.com.cn
+  - DOMAIN-SUFFIX,icloud.com.edgekey.net
   - DOMAIN-SUFFIX,icloud.de
   - DOMAIN-SUFFIX,icloud.ee
   - DOMAIN-SUFFIX,icloud.fi
@@ -4763,6 +4769,7 @@ payload:
   - DOMAIN-SUFFIX,lovemarca.com
   - DOMAIN-SUFFIX,lovina.app
   - DOMAIN-SUFFIX,lrfdsoftware.com
+  - DOMAIN-SUFFIX,ls-apple.com.akadns.net
   - DOMAIN-SUFFIX,luckysrv.de
   - DOMAIN-SUFFIX,lunchwithpype.com
   - DOMAIN-SUFFIX,lvcampaign.com
@@ -5658,6 +5665,7 @@ payload:
   - DOMAIN-SUFFIX,oracleimg.com
   - DOMAIN-SUFFIX,oracleinfinity.io
   - DOMAIN-SUFFIX,orbitera.com
+  - DOMAIN-SUFFIX,origin-apple.com.akadns.net
   - DOMAIN-SUFFIX,orithegame.com
   - DOMAIN-SUFFIX,orthopaedic-cadcam.com
   - DOMAIN-SUFFIX,orthotics-cadcam.com
@@ -5834,6 +5842,7 @@ payload:
   - DOMAIN-SUFFIX,publicsuffix.org
   - DOMAIN-SUFFIX,publishproxy.com
   - DOMAIN-SUFFIX,pullstring.net
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net
   - DOMAIN-SUFFIX,pushgrow.io
   - DOMAIN-SUFFIX,pv-cdn.net
   - DOMAIN-SUFFIX,pwabuilder.com
@@ -7662,7 +7671,6 @@ payload:
   - DOMAIN,app-site-association.cdn-apple.com
   - DOMAIN,appldnld.apple.com
   - DOMAIN,appldnld.g.aaplimg.com
-  - DOMAIN,apple.com.akadns.net
   - DOMAIN,appleid.cdn-apple.com
   - DOMAIN,apps.mzstatic.com
   - DOMAIN,apps5.oingo.com
@@ -7744,7 +7752,6 @@ payload:
   - DOMAIN,collaborate.download.prss.microsoft.com
   - DOMAIN,collaborateppe.download.prss.microsoft.com
   - DOMAIN,communities.apple.com
-  - DOMAIN,configuration-lb.ls-apple.com.akadns.net
   - DOMAIN,configuration.apple.com.akadns.net
   - DOMAIN,configuration.apple.com
   - DOMAIN,configuration.ls.apple.com
@@ -8043,7 +8050,6 @@ payload:
   - DOMAIN,prod-support.apple-support.akadns.net
   - DOMAIN,prod.databe.floonet.goog
   - DOMAIN,publicassets.cdn-apple.com
-  - DOMAIN,push-apple.com.akadns.net
   - DOMAIN,qiao-cn.com
   - DOMAIN,qpx.googleflights.net
   - DOMAIN,r0.mail.ru
@@ -8206,7 +8212,6 @@ payload:
   - DOMAIN,weatherkit.apple.com
   - DOMAIN,whiteline.mail.ru
   - DOMAIN,windbg.download.prss.microsoft.com
-  - DOMAIN,www-cdn.icloud.com.akadns.net
   - DOMAIN,www-google-analytics.l.google.com
   - DOMAIN,www-googletagmanager.l.google.com
   - DOMAIN,www.apple.com.edgekey.net.globalredir.akadns.net
