@@ -1,5 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,11222.cn
+  - DOMAIN-SUFFIX,123u.com
   - DOMAIN-SUFFIX,13a.com
   - DOMAIN-SUFFIX,17173.com
   - DOMAIN-SUFFIX,17173cdn.com
@@ -62,6 +63,7 @@ payload:
   - DOMAIN-SUFFIX,71acg.net
   - DOMAIN-SUFFIX,71edge.com
   - DOMAIN-SUFFIX,7k7k.com
+  - DOMAIN-SUFFIX,7road.com
   - DOMAIN-SUFFIX,91q.com
   - DOMAIN-SUFFIX,97ting.com
   - DOMAIN-SUFFIX,9game.cn
@@ -210,6 +212,7 @@ payload:
   - DOMAIN-SUFFIX,chatwrite.net
   - DOMAIN-SUFFIX,chatxiaoxiang.com
   - DOMAIN-SUFFIX,chatyuewen.cn
+  - DOMAIN-SUFFIX,chinahpsy.com
   - DOMAIN-SUFFIX,chuapp.com
   - DOMAIN-SUFFIX,chunithm.wahlap.com
   - DOMAIN-SUFFIX,cibn.cc
@@ -374,6 +377,7 @@ payload:
   - DOMAIN-SUFFIX,gameres.com
   - DOMAIN-SUFFIX,gamersky.com
   - DOMAIN-SUFFIX,gamewower.com
+  - DOMAIN-SUFFIX,gaoshouyou.com
   - DOMAIN-SUFFIX,gcloudcs.com
   - DOMAIN-SUFFIX,gcloudcstest.com
   - DOMAIN-SUFFIX,gcloudcstestonly.com
@@ -422,6 +426,7 @@ payload:
   - DOMAIN-SUFFIX,hongxiu.com
   - DOMAIN-SUFFIX,hotread.com
   - DOMAIN-SUFFIX,huajiao.com
+  - DOMAIN-SUFFIX,huanle.com
   - DOMAIN-SUFFIX,huasheng.cn
   - DOMAIN-SUFFIX,hunaniptv.com
   - DOMAIN-SUFFIX,hunantv.com
@@ -494,6 +499,8 @@ payload:
   - DOMAIN-SUFFIX,jiuyue919.com
   - DOMAIN-SUFFIX,jjwxc.net
   - DOMAIN-SUFFIX,juequling.com
+  - DOMAIN-SUFFIX,juwan.com
+  - DOMAIN-SUFFIX,juxia.com
   - DOMAIN-SUFFIX,jvcsmart.cn
   - DOMAIN-SUFFIX,jvcsmart.com.cn
   - DOMAIN-SUFFIX,kajicam.com
@@ -509,6 +516,7 @@ payload:
   - DOMAIN-SUFFIX,kskwai.com
   - DOMAIN-SUFFIX,kspkg.com
   - DOMAIN-SUFFIX,ktv.com
+  - DOMAIN-SUFFIX,ku25.com
   - DOMAIN-SUFFIX,ku6.com
   - DOMAIN-SUFFIX,ku6cdn.com
   - DOMAIN-SUFFIX,ku6img.com
@@ -564,6 +572,7 @@ payload:
   - DOMAIN-SUFFIX,letvcdn.com
   - DOMAIN-SUFFIX,letvimg.com
   - DOMAIN-SUFFIX,leyuansu.com
+  - DOMAIN-SUFFIX,lezi.com
   - DOMAIN-SUFFIX,lifexue.com
   - DOMAIN-SUFFIX,lingxigames.com
   - DOMAIN-SUFFIX,lizhi.fm
@@ -573,6 +582,7 @@ payload:
   - DOMAIN-SUFFIX,log.hunantv.com
   - DOMAIN-SUFFIX,log.v2.hunantv.com
   - DOMAIN-SUFFIX,longtugame.com
+  - DOMAIN-SUFFIX,lovengame.com
   - DOMAIN-SUFFIX,lrts.me
   - DOMAIN-SUFFIX,lsplayer.com
   - DOMAIN-SUFFIX,lstat.youku.com
@@ -722,7 +732,9 @@ payload:
   - DOMAIN-SUFFIX,rrmj.plus
   - DOMAIN-SUFFIX,rrsp.app
   - DOMAIN-SUFFIX,rrsp.com.cn
+  - DOMAIN-SUFFIX,ruyi.cn
   - DOMAIN-SUFFIX,s-adashx.ut.youku.com
+  - DOMAIN-SUFFIX,sanguosha.cn
   - DOMAIN-SUFFIX,sanguosha.com
   - DOMAIN-SUFFIX,sao.cn
   - DOMAIN-SUFFIX,saolife.com
@@ -737,6 +749,7 @@ payload:
   - DOMAIN-SUFFIX,seasunwbl.com
   - DOMAIN-SUFFIX,sfacg.com
   - DOMAIN-SUFFIX,sgamer.com
+  - DOMAIN-SUFFIX,shengfm.cn
   - DOMAIN-SUFFIX,shengqugames.com
   - DOMAIN-SUFFIX,shoutanjjj.com
   - DOMAIN-SUFFIX,showstart.com
@@ -819,6 +832,7 @@ payload:
   - DOMAIN-SUFFIX,vrzwk.top
   - DOMAIN-SUFFIX,vsread.com
   - DOMAIN-SUFFIX,wahlap.net
+  - DOMAIN-SUFFIX,wan.com
   - DOMAIN-SUFFIX,wanmei.com
   - DOMAIN-SUFFIX,wanwan4399.com
   - DOMAIN-SUFFIX,wasu.cn
@@ -885,6 +899,7 @@ payload:
   - DOMAIN-SUFFIX,ykad-data.youku.com
   - DOMAIN-SUFFIX,ykimg.com
   - DOMAIN-SUFFIX,yo9.com
+  - DOMAIN-SUFFIX,yokagames.com
   - DOMAIN-SUFFIX,yokaverse.com
   - DOMAIN-SUFFIX,youba.com
   - DOMAIN-SUFFIX,youku.com
@@ -919,6 +934,8 @@ payload:
   - DOMAIN-SUFFIX,zhuoyuegame.com
   - DOMAIN-SUFFIX,zjshulong.com
   - DOMAIN-SUFFIX,zongheng.com
+  - DOMAIN-SUFFIX,zt-g.com
+  - DOMAIN-SUFFIX,ztgame.com
   - DOMAIN-SUFFIX,zx.com
   - DOMAIN,ads3-normal-hl.zijieapi.com
   - DOMAIN,ads3-normal.zijieapi.com
