@@ -28,6 +28,7 @@ payload:
   - IP-CIDR6,2001:470:758d::/48
   - IP-CIDR6,2001:4b28:c400::/40
   - IP-CIDR6,2401:b60:1470::/44
+  - IP-CIDR6,2401:af20:1b72::/48
   - IP-CIDR6,2602:814:fd24::/46
   - IP-CIDR6,2606:40:2302::/48
   - IP-CIDR6,2606:54c0:3198::/45
@@ -53,6 +54,7 @@ payload:
   - IP-CIDR6,2a02:e92::/31
   - IP-CIDR6,2a02:e94::/30
   - IP-CIDR6,2a03:ee00::/32
+  - IP-CIDR6,2a04:1d42:c400::/40
   - IP-CIDR6,2a04:4e41:1c2::/48
   - IP-CIDR6,2a04:4e41:130d::/48
   - IP-CIDR6,2a04:4e41:4e07::/48
@@ -78,6 +80,17 @@ payload:
   - IP-CIDR6,2a0c:9a46:34a::/48
   - IP-CIDR6,2a0d:2684:4a::/48
   - IP-CIDR6,2a0d:3341:ab00::/40
+  - IP-CIDR6,2a0e:4003:bb1c:4f1::/64
+  - IP-CIDR6,2a0e:4003:bb1c:4f2::/63
+  - IP-CIDR6,2a0e:4003:bb1c:4f4::/62
+  - IP-CIDR6,2a0e:4003:bb1c:4f8::/61
+  - IP-CIDR6,2a0e:4003:bb1c:500::/56
+  - IP-CIDR6,2a0e:4003:bb1c:600::/55
+  - IP-CIDR6,2a0e:4003:bb1c:800::/53
+  - IP-CIDR6,2a0e:4003:bb1c:1000::/52
+  - IP-CIDR6,2a0e:4003:bb1c:2000::/51
+  - IP-CIDR6,2a0e:4003:bb1c:4000::/50
+  - IP-CIDR6,2a0e:4003:bb1c:8000::/49
   - IP-CIDR6,2a0e:97c0:4b4b::/48
   - IP-CIDR6,2a0e:b107:2420::/45
   - IP-CIDR6,2a0f:1cc1:bb90::/44
@@ -86,11 +99,15 @@ payload:
   - IP-CIDR6,2a0f:85c1:b50::/44
   - IP-CIDR6,2a10:24c0:c442::/48
   - IP-CIDR6,2a10:24c0:e51a::/48
+  - IP-CIDR6,2a10:24c4:8c0::/44
+  - IP-CIDR6,2a10:24c4:48c0::/44
   - IP-CIDR6,2a10:fa81:1849::/48
   - IP-CIDR6,2a11:a683:1000::/36
+  - IP-CIDR6,2a12:bec4:1574::/48
   - IP-CIDR6,2a12:f381:c400::/40
   - IP-CIDR6,2a12:f382:c400::/40
   - IP-CIDR6,2a13:b487:5028::/48
+  - IP-CIDR6,2a13:c8c4:fda5::/48
   - IP-CIDR6,2a14:2d45:4900::/40
   - IP-CIDR6,2a14:67c2:830::/48
   - IP-CIDR6,2a14:7580:cf49::/48
