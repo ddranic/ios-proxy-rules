@@ -533,6 +533,8 @@ payload:
   - DOMAIN-SUFFIX,activitybyte.com
   - DOMAIN-SUFFIX,acwifi.net
   - DOMAIN-SUFFIX,acwing.com
+  - DOMAIN-SUFFIX,ad-cdn.qingting.fm
+  - DOMAIN-SUFFIX,ad-cdn.qtfm.cn
   - DOMAIN-SUFFIX,ad.api.3g.youku.com
   - DOMAIN-SUFFIX,ad.api.mobile.youku.com
   - DOMAIN-SUFFIX,ad.api.moji.com
@@ -542,7 +544,9 @@ payload:
   - DOMAIN-SUFFIX,ad.m.iqiyi.com
   - DOMAIN-SUFFIX,ad.mi.com
   - DOMAIN-SUFFIX,ad.mobile.youku.com
+  - DOMAIN-SUFFIX,ad.qingting.fm
   - DOMAIN-SUFFIX,ad.qq.com
+  - DOMAIN-SUFFIX,ad.qtfm.cn
   - DOMAIN-SUFFIX,ad.qun.qq.com
   - DOMAIN-SUFFIX,ad.sina.com.cn
   - DOMAIN-SUFFIX,ad.tencentmusic.com
@@ -574,6 +578,8 @@ payload:
   - DOMAIN-SUFFIX,adimg.mobile.sina.cn
   - DOMAIN-SUFFIX,adimg.uve.weibo.com
   - DOMAIN-SUFFIX,adkwai.com
+  - DOMAIN-SUFFIX,adlaunch.qingting.fm
+  - DOMAIN-SUFFIX,adlaunch.qtfm.cn
   - DOMAIN-SUFFIX,admin5.com
   - DOMAIN-SUFFIX,admincdn.com
   - DOMAIN-SUFFIX,admob.xiaomi.com
@@ -5956,6 +5962,7 @@ payload:
   - DOMAIN-SUFFIX,qingstor.com
   - DOMAIN-SUFFIX,qingting.fm
   - DOMAIN-SUFFIX,qingtingai.net
+  - DOMAIN-SUFFIX,qingtingfm.com
   - DOMAIN-SUFFIX,qingtingtrip.com
   - DOMAIN-SUFFIX,qingzhouip.com
   - DOMAIN-SUFFIX,qiniu.com
@@ -6050,8 +6057,6 @@ payload:
   - DOMAIN-SUFFIX,qweather.com
   - DOMAIN-SUFFIX,qweather.net
   - DOMAIN-SUFFIX,qweatherapi.com
-  - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qwps.cn
   - DOMAIN-SUFFIX,qy.net
   - DOMAIN-SUFFIX,qyer.com

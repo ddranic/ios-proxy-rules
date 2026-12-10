@@ -4,14 +4,11 @@
     {
       "domain": [
         "izattime.qcomgeo2.com",
-        "ntp-b.nist.gov",
-        "ntp-c.colorado.edu",
-        "ntp-d.nist.gov",
-        "ntp-wwv.nist.gov",
         "ntp.aliyun.com",
         "ntp.tencent.com",
         "ntp.time.nl",
         "ntp.ubuntu.com",
+        "ntp.ufe.cz",
         "ntp0.ntp-servers.net",
         "ntp1.aliyun.com",
         "ntp1.ntp-servers.net",
@@ -36,6 +33,7 @@
         "ntp7.ntp-servers.net",
         "ntppool1.time.nl",
         "ntppool2.time.nl",
+        "stdtime.gov.hk",
         "time-a-b.nist.gov",
         "time-a-g.nist.gov",
         "time-a-wwv.nist.gov",
@@ -55,12 +53,17 @@
         "time.apple.com",
         "time.asia.apple.com",
         "time.aws.com",
+        "time.chu.nrc.ca",
         "time.cloudflare.com",
         "time.euro.apple.com",
         "time.facebook.com",
         "time.google.com",
+        "time.hko.hk",
         "time.izatcloud.net",
         "time.nist.gov",
+        "time.nrc.ca",
+        "time.smg.gov.mo",
+        "time.ufe.cz",
         "time.windows.com",
         "time.xtracloud.net",
         "time1.facebook.com",
@@ -72,11 +75,7 @@
         "time4.facebook.com",
         "time4.google.com",
         "time5.facebook.com",
-        "ut1-time.colorado.edu",
         "ut1-wwv.nist.gov",
-        "utcnist.colorado.edu",
-        "utcnist2.colorado.edu",
-        "utcnist3.colorado.edu",
         "xtratime.qcomgeo2.com"
       ]
     },
@@ -104,7 +103,6 @@
         "ntp.t.ring.gr.jp",
         "ntp.tohoku.ac.jp",
         "ntp.tut.ac.jp",
-        "ntp.ufe.cz",
         "ntp0.ring.gr.jp",
         "ntp1.jst.mfeed.ad.jp",
         "ntp1.plala.or.jp",
@@ -121,8 +119,7 @@
         "ntp3.jst.mfeed.ad.jp",
         "ntp3.v6.mfeed.ad.jp",
         "pool.ntp.org",
-        "s2csntp.miz.nao.ac.jp",
-        "time.nrc.ca"
+        "s2csntp.miz.nao.ac.jp"
       ]
     }
   ]
