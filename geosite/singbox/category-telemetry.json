@@ -73,6 +73,7 @@
     },
     {
       "domain_suffix": [
+        "51.la",
         "adash-c.m.taobao.com",
         "adash-c.ut.taobao.com",
         "adash-emas.cn-hangzhou.aliyuncs.com",
@@ -157,6 +158,7 @@
         "engagement-static.eu.amplitude.com",
         "extlog.snssdk.com",
         "fclog.baidu.com",
+        "flurry.com",
         "gs.amplitude.com",
         "gs.eu.amplitude.com",
         "h-adashx.ut.ele.me",
