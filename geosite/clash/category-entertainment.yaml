@@ -1885,6 +1885,7 @@ payload:
   - DOMAIN,alibaba.cdn.steampipe.steamcontent.com
   - DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
   - DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,amp-api-edge.music.apple.com
   - DOMAIN,amp-api.music.apple.com
   - DOMAIN,amp-api.podcasts.apple.com
