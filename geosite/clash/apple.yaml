@@ -1607,6 +1607,7 @@ payload:
   - DOMAIN,s3.mzstatic.com
   - DOMAIN,s4.mzstatic.com
   - DOMAIN,s5.mzstatic.com
+  - DOMAIN,sandbox.itunes.apple.com
   - DOMAIN,se-edge.itunes.apple.com
   - DOMAIN,se2.itunes.apple.com
   - DOMAIN,search.itunes.apple.com
