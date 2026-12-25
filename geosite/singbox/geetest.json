@@ -8,7 +8,9 @@
     },
     {
       "domain_suffix": [
-        "geetest.com"
+        "geetest.com",
+        "geevisit.com",
+        "gsensebot.com"
       ]
     }
   ]
