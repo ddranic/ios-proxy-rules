@@ -28,6 +28,7 @@ payload:
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
+  - DOMAIN-SUFFIX,stitch.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN,aicode.clients.google.com
   - DOMAIN,aicode.clients6.google.com
@@ -58,5 +59,6 @@ payload:
   - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com

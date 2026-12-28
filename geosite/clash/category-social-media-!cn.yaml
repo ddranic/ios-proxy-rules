@@ -622,5 +622,6 @@ payload:
   - DOMAIN,fbcdn-a.akamaihd.net
   - DOMAIN,licdn.cn.cdn20.com
   - DOMAIN,linkedin.sc.omtrdc.net
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN,stats.vk-portal.net
   - DOMAIN,target.vk.com
