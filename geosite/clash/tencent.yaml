@@ -551,6 +551,7 @@ payload:
   - DOMAIN-SUFFIX,tencentcloudapi.com
   - DOMAIN-SUFFIX,tencentcloudclub.com
   - DOMAIN-SUFFIX,tencentcloudcr.com
+  - DOMAIN-SUFFIX,tencentcloudmaas.com
   - DOMAIN-SUFFIX,tencentcloudmarket.com
   - DOMAIN-SUFFIX,tencentcloudns.com
   - DOMAIN-SUFFIX,tencentcloudsec.com
@@ -570,6 +571,7 @@ payload:
   - DOMAIN-SUFFIX,tencentgames.com
   - DOMAIN-SUFFIX,tencentid.com
   - DOMAIN-SUFFIX,tencentidentity.com
+  - DOMAIN-SUFFIX,tencentmaas.com
   - DOMAIN-SUFFIX,tencentmiying.com
   - DOMAIN-SUFFIX,tencentmusic.com
   - DOMAIN-SUFFIX,tencentproxy.com

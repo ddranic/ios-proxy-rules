@@ -16,6 +16,9 @@
     },
     {
       "domain_suffix": [
+        "ads-api.tiktok.com",
+        "ads-sg.tiktok.com",
+        "ads.tiktok.com",
         "ae-ad-1.myhuaweicloud.com",
         "ae-rus.net",
         "aedns.ru",
@@ -72,6 +75,7 @@
         "alihealth.hk",
         "alipay.hk",
         "alipaymo.com",
+        "analytics-sg.tiktok.com",
         "analytics.tiktok.com",
         "anker-in.com",
         "anker.com",
@@ -137,7 +141,9 @@
         "ca-east-201.myhuaweicloud.com",
         "ca.file.myqcloud.com",
         "capcut.com",
+        "capcutapi.com",
         "capcutcdn-us.com",
+        "capcutstatic.com",
         "ccbintl.com.hk",
         "ccbseoul.com",
         "chinatelecomglobal.com",
