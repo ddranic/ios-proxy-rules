@@ -379,6 +379,7 @@ payload:
   - DOMAIN-SUFFIX,qidian.com
   - DOMAIN-SUFFIX,qlivecdn.com
   - DOMAIN-SUFFIX,qlogo.cn
+  - DOMAIN-SUFFIX,qmail.com
   - DOMAIN-SUFFIX,qpic.cn
   - DOMAIN-SUFFIX,qq.cn.com
   - DOMAIN-SUFFIX,qq.com
@@ -405,6 +406,7 @@ payload:
   - DOMAIN-SUFFIX,robloxdev.cn
   - DOMAIN-SUFFIX,rongshuxia.com
   - DOMAIN-SUFFIX,rtx.com.cn
+  - DOMAIN-SUFFIX,rtxapp.com
   - DOMAIN-SUFFIX,rumt-sg.com
   - DOMAIN-SUFFIX,rumt-us.com
   - DOMAIN-SUFFIX,rumt-zh.com
@@ -572,11 +574,14 @@ payload:
   - DOMAIN-SUFFIX,tencentid.com
   - DOMAIN-SUFFIX,tencentidentity.com
   - DOMAIN-SUFFIX,tencentmaas.com
+  - DOMAIN-SUFFIX,tencentmeeting.cn
+  - DOMAIN-SUFFIX,tencentmeeting.com
   - DOMAIN-SUFFIX,tencentmiying.com
   - DOMAIN-SUFFIX,tencentmusic.com
   - DOMAIN-SUFFIX,tencentproxy.com
   - DOMAIN-SUFFIX,tencentrio.com
   - DOMAIN-SUFFIX,tencentstart.com
+  - DOMAIN-SUFFIX,tencentsuite.com
   - DOMAIN-SUFFIX,tencenttid.com
   - DOMAIN-SUFFIX,tencentwemeet.club
   - DOMAIN-SUFFIX,tencentwepark.com
@@ -661,6 +666,7 @@ payload:
   - DOMAIN-SUFFIX,wxgateway.com
   - DOMAIN-SUFFIX,wxlivecdn.com
   - DOMAIN-SUFFIX,wxmpurl.cn
+  - DOMAIN-SUFFIX,wxworklive.com
   - DOMAIN-SUFFIX,xiangrikuijianzhan.com
   - DOMAIN-SUFFIX,xiangrikuisite.com
   - DOMAIN-SUFFIX,ximalaya.com
